@@ -1,0 +1,198 @@
+
+{
+    "masculine": {
+        "name": "Masculino",
+        "sections": [
+            {
+                "type": "pageBigImage",
+                "items": [
+                    {
+                        "image": "https://images.milledcdn.com/2018-10-11/LXI0PfIwxbjovf5w/uaYZOEZKh9Y9.jpg",
+                        "deeplink": "app://whatzap"
+                    },
+                    {
+                        "image": "https://htech.vtexassets.com/assets/vtex.file-manager-graphql/images/eae53551-fb31-4a2d-8eaf-f809cfed0e3c___b3f1a659c035e015d7ba86f7087f5e1e.jpg",
+                        "deeplink": "app://whatzap"
+                    },
+                    {
+                        "image": "https://i.pinimg.com/236x/c5/fb/51/c5fb51c19098b40af6934f19b6d9htech4.jpg",
+                        "deeplink": "app://whatzap"
+                    }
+                ]
+            },
+            {
+                "type": "singleWideImage",
+                "items": [
+                    {
+                        "image": "https://appb2c-pages.s3.amazonaws.com/home/contents/2020_40OFF-segunda-peca-v2/iphone/dirXHDPI/40off-v2.png",
+                        "deeplink": "app://whatzap"
+                    }
+                ]
+            },
+            {
+                "type": "listSmallImage",
+                "title": "Ta bombando!",
+                "items": [
+                    {
+                        "image": "https://htech.vtexassets.com/arquivos/ids/55468105-1600-auto?v=637971146646930000&width=1600&height=auto&aspect=true",
+                        "text": "Alfaiataria Colorida",
+                        "deeplink": "app://whatzap"
+                    },
+                    {
+                        "image": "https://htech.vtexassets.com/arquivos/ids/34503426-800-auto?v=637671501323800000&width=800&height=auto&aspect=true",
+                        "text": "Top estampado",
+                        "deeplink": "app://whatzap"
+                    },{
+                        "image": "https://lilianpacce.s3.amazonaws.com/wp-content/uploads/2016/10/071016-tatiana-loureiro-c-e-a-1.jpg",
+                        "text": "Sapatos femininos",
+                        "deeplink": "app://whatzap"
+                    }
+                ]
+            },
+            {
+                "type": "categories",
+                "title": "Navegue por categoria",
+                "items": [
+                    {
+                        "image": "https://cdn-icons-png.flaticon.com/512/103/103972.png?w=360",
+                        "text": "Blusas",
+                        "deeplink": "app://whatzap"
+                    },
+                    {
+                        "image": "https://cdn-icons-png.flaticon.com/512/2093/2093764.png",
+                        "text": "Calças",
+                        "deeplink": "app://whatzap"
+                    },
+                    {
+                        "image": "https://cdn.icon-icons.com/icons2/2070/PNG/512/dress_icon_126365.png",
+                        "text": "Vestidos",
+                        "deeplink": "app://whatzap"
+                    },
+                    {
+                        "image": "https://cdn-icons-png.flaticon.com/512/1461/1461446.png",
+                        "text": "Moda íntima",
+                        "deeplink": "app://whatzap"
+                    },
+                    {
+                        "image": "https://cdn-icons-png.flaticon.com/512/2069/2069950.png",
+                        "text": "Calçados",
+                        "deeplink": "app://whatzap"
+                    },
+                    {
+                        "image": "https://cdn-icons-png.flaticon.com/512/1615/1615481.png",
+                        "text": "Beleza",
+                        "deeplink": "app://whatzap"
+                    },
+                    {
+                        "image": "https://cdn-icons-png.flaticon.com/512/106/106011.png",
+                        "text": "Moda praia",
+                        "deeplink": "app://whatzap"
+                    },
+                    {
+                        "image": "https://cdn-icons-png.flaticon.com/512/1850/1850518.png",
+                        "text": "Moda esportiva",
+                        "deeplink": "app://whatzap"
+                    }
+                ]
+            },
+            {
+                "type": "listWideImage",
+                "title": "Está em alta!",
+                "items": [
+                    {
+                        "image": "https://images.milledcdn.com/2020-03-11/IX0Kx0INNXt1KsDt/sFkIr2nn1OFX.jpg",
+                        "title": "Mindset",
+                        "text": "O segredo de looks incríveis é manter o balanço entre peças básicas e fashinistas!",
+                        "deeplink": "app://whatzap"
+                    },
+                    {
+                        "image": "https://images.milledcdn.com/2020-03-11/IX0Kx0INNXt1KsDt/sFkIr2nn1OFX.jpg",
+                        "title": "Alto astral!",
+                        "text": "Ter um estilo é fundamental para manter seu Astral nas alturas, conte com a gente.",
+                        "deeplink": "app://whatzap"
+                    }
+                ]
+            },
+            {
+                "type": "listServices",
+                "title": "Serviços",
+                "items": [
+                    {
+                        "image": "https://loja.chillibeans.com.br/arquivos/c-whatsapp-go-to.png?v=637311025105770000",
+                        "text": "Wap",
+                        "deeplink": "app://whatzap"
+                    },
+                    {
+                        "image": "https://i.pinimg.com/originals/d8/35/ce/d835ce7617e2cd36d571f72952c11e7f.png",
+                        "text": "Loja pay",
+                        "deeplink": "app://whatzap"
+                    }
+                ]
+            },
+            {
+                "type": "bubbles",
+                "title": "Conheça nossos parceiros",
+                "items": [
+                    {
+                        "image": "https://images.htech-ecommerce.com.br/home/contents/bubbles-marketplace/bubbles-beauty-box.png",
+                        "text": "Beauty Box",
+                        "deeplink": "app://beauty_box"
+                    },
+                    {
+                        "image": "https://appb2c-pages.s3.amazonaws.com/home/contents/bubbles-marketplace/bubbles-mind.png",
+                        "text": "Mind",
+                        "deeplink": "app://mind"
+                    },
+                    {
+                        "image": "https://images.htech-ecommerce.com.br/home/contents/bubbles-marketplace/bubbles-dog-u.png",
+                        "text": "Dog U",
+                        "deeplink": "app://dog_u"
+                    },
+                    {
+                        "image": "https://images.htech-ecommerce.com.br/home/contents/bubbles-marketplace/bubbles-flaminga.png",
+                        "text": "Flaminga",
+                        "deeplink": "app://flaminga"
+                    },
+                    {
+                        "image": "https://images.htech-ecommerce.com.br/home/contents/bubbles-marketplace/bubbles-key-design.png",
+                        "text": "Key Design",
+                        "deeplink": "app://key_design"
+                    },
+                    {
+                        "image": "https://images.htech-ecommerce.com.br/home/contents/bubbles-marketplace/bubbles-multilaser.png",
+                        "text": "Multilazer",
+                        "deeplink": "app://multilazer"
+                    },
+                    {
+                        "image": "https://images.htech-ecommerce.com.br/home/contents/bubbles-marketplace/bubbles-time-center.png",
+                        "text": "Time center",
+                        "deeplink": "app://time_center"
+                    }
+                ]
+            }
+        ]
+    },
+    "feminine": {
+        "name": "Feminino",
+        "sections": [
+            {
+                "type": "singleWideImage",
+                "items": [
+                    {
+                        "image": "https://...",
+                        "deeplink": "app://anything"
+                    }
+                ]
+            }
+        ]
+    }, 
+    "childish": {
+        "name": "Infantil"
+    },
+    "electronics": {
+        "name": "Eletrônicos"
+    },
+    "shoes": {
+        "name": "Calçados"
+    }
+}

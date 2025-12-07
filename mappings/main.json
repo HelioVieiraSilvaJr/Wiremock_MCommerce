@@ -1,0 +1,14 @@
+{
+  "request" : {
+    "url" : "/",
+    "method" : "GET"
+  },
+  "response" : {
+    "status" : 200,
+    "fixedDelayMilliseconds": 0,
+    "body" : "{\"api\":\"Wiremock - Desafio do E-Commerce\"}",
+    "headers" : {
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  }
+}

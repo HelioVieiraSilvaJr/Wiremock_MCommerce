@@ -1,0 +1,46 @@
+{
+  "mappings": [
+    {
+      "scenarioName": "Buscar produtos por 'texto'",
+      "request": {
+        "url": "/products%3Ftext%3Dmeia",
+        "method": "GET"
+      },
+      "response": {
+        "status": 200,
+        "bodyFileName": "product/list/productList1.json",
+        "headers": {
+          "Content-Type": "application/json; charset=utf-8"
+        }
+      }
+    },
+    {
+      "scenarioName": "Login do usuário do Mano",
+      "request": {
+        "url": "/products%3Ftext%3Dblusa",
+        "method": "GET"
+      },
+      "response": {
+        "status": 200,
+        "bodyFileName": "product/list/productList2.json",
+        "headers": {
+          "Content-Type": "application/json; charset=utf-8"
+        }
+      }
+    },
+{
+      "scenarioName": "Login do usuário do Mano",
+      "request": {
+        "url": "/products?text=blusa",
+        "method": "GET"
+      },
+      "response": {
+        "status": 200,
+        "bodyFileName": "product/list/productList2.json",
+        "headers": {
+          "Content-Type": "application/json; charset=utf-8"
+        }
+      }
+    }
+  ]
+}
