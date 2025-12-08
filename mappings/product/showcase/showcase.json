@@ -41,6 +41,20 @@
           "Content-Type": "application/json; charset=utf-8"
         }
       }
+    },
+    {
+      "scenarioName": "Buscar produtos por 'coleções' - Calças femininas",
+      "request": {
+        "url": "/showcase/jassen",
+        "method": "GET"
+      },
+      "response": {
+        "status": 200,
+        "bodyFileName": "product/showcase/showcase3.json",
+        "headers": {
+          "Content-Type": "application/json; charset=utf-8"
+        }
+      }
     }
   ]
 }

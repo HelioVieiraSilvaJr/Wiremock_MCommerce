@@ -1,0 +1,78 @@
+{
+    "sections": [
+        {
+            "type": "productList",
+            "title": "Broeken",
+            "items": [
+                {
+                    "title": "Campbell Padded Jacket Zeton",
+                    "productId": "campbell-padded-jacket-zeton-102741-001",
+                    "tag": "-40%",
+                    "action": "none",
+                    "price": "159,99",
+                    "pricePromotional": "95,95",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/1/0/102741_001_11.jpg"
+                },
+                {
+                    "title": "PME Legend Ice Pilot Parka",
+                    "productId": "pme-legend-ice-pilot-parka-106032-001",
+                    "tag": "-20%",
+                    "action": "none",
+                    "price": "399,99",
+                    "pricePromotional": "319,95",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/1/0/106032_001_30.jpg"
+                },
+                {
+                    "title": "PME Legend Dee-icer Gewatteerde jas",
+                    "productId": "pme-legend-dee-icer-gewatteerde-jas-105944-001",
+                    "tag": "-20%",
+                    "action": "none",
+                    "price": "299,99",
+                    "pricePromotional": "239,95",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/1/0/105944_001_30.jpg"
+                },
+                {
+                    "title": "Recall Gewatteerde jas",
+                    "productId": "recall-padded-jacket-zoran-102743-001",
+                    "tag": "-30%",
+                    "action": "none",
+                    "price": "179,99",
+                    "pricePromotional": "125,95",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/1/0/102743_001_11.jpg"
+                },
+                {
+                    "title": "Campbell Overcoat",
+                    "productId": "campbell-coat-103046-002",
+                    "tag": "-20%",
+                    "action": "none",
+                    "price": "299,99",
+                    "pricePromotional": "239,95",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/1/0/103046_002_11.jpg"
+                },
+                {
+                    "title": "Campbell Parka",
+                    "productId": "campbell-lunna-parka-102022-002",
+                    "tag": "-20%",
+                    "action": "none",
+                    "price": "229,95",
+                    "pricePromotional": "183,95",
+                    "imageUrl": "https://www.onlyformen.nl/img/1023/1279/webp/catalog/product/1/0/102022_002_11.jpg"
+                },
+                {
+                    "title": "PME Legend Freightyet Gewatteerde jas",
+                    "productId": "pme-legend-freightyet-gewatteerde-jas-105948-001",
+                    "action": "none",
+                    "price": "199,99",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/1/0/105948_001_30.jpg"
+                },
+                {
+                    "title": "PME Legend Bodywarmer",
+                    "productId": "pme-legend-bodywarmer-107866-001",
+                    "action": "none",
+                    "price": "119,99",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/1/0/107866_001_30.jpg"
+                }
+            ]
+        }
+    ]
+}
