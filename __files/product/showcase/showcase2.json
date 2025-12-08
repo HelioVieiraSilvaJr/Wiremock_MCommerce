@@ -1,0 +1,59 @@
+{
+    "sections": [
+        {
+            "type": "productList",
+            "title": "Broeken",
+            "items": [
+                {
+                    "title": "Campbell Gewatteerde jas",
+                    "link": "/showcase/Truien-&-Vesten",
+                    "action": "none",
+                    "tag": "3x 99.99",
+                    "price": "99,99",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/1/0/106268_001_11_1.jpg"
+                },
+                {
+                    "title": "The BLUEPRINT Premium Schipperstrui",
+                    "link": "showcase/broeken",
+                    "tag": "3 voor 99,95",
+                    "action": "none",
+                    "price": "79,95",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/7/078481_001_1.jpg"
+                },
+                {
+                    "title": "J.C. RAGS Sweater",
+                    "link": "showcase/jassen",
+                    "action": "none",
+                    "tag": "50% korting",
+                    "price": "99,99",
+                    "pricePromotional": "49,95",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/9/099155_004_11.jpg"
+                },
+                {
+                    "title": "The BLUEPRINT Premium Schipperstrui",
+                    "link": "showcase/overhemden",
+                    "action": "none",
+                    "tag": "20% korting",
+                    "price": "143,95",
+                    "imageUrl": "https://www.onlyformen.nl/img/1023/1279/webp/catalog/product/0/5/059702_025_1.jpg"
+                },
+                {
+                    "title": "Campbell Vest",
+                    "link": "/showcase/Truien-&-Vesten",
+                    "action": "none",
+                    "price": "149,99",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/9/099170_001_11.jpg"
+                },
+                {
+                    "title": "Campbell Gewatteerde jas",
+                    "link": "/showcase/Truien-&-Vesten",
+                    "tag": "40% korting",
+                    "action": "none",
+                    "price": "129,99",
+                    "pricePromotional": "77,95",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/9/099190_004_11.jpg"
+                }
+            ]
+        }
+    ]
+}

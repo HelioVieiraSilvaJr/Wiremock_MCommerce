@@ -1,42 +1,42 @@
 {
   "mappings": [
     {
-      "scenarioName": "Buscar produtos por 'texto'",
+      "scenarioName": "Buscar produtos por 'coleções' - Home",
       "request": {
-        "url": "/products%3Ftext%3Dmeia",
+        "url": "/showcase/home",
         "method": "GET"
       },
       "response": {
         "status": 200,
-        "bodyFileName": "product/list/productList1.json",
+        "bodyFileName": "product/showcase/showcaseHome.json",
         "headers": {
           "Content-Type": "application/json; charset=utf-8"
         }
       }
     },
     {
-      "scenarioName": "Login do usuário do Mano",
+      "scenarioName": "Buscar produtos por 'coleções' - Calças masculinas",
       "request": {
-        "url": "/products%3Ftext%3Dblusa",
+        "url": "/showcase/Truien-&-Vesten",
         "method": "GET"
       },
       "response": {
         "status": 200,
-        "bodyFileName": "product/list/productList2.json",
+        "bodyFileName": "product/showcase/showcase1.json",
         "headers": {
           "Content-Type": "application/json; charset=utf-8"
         }
       }
     },
-{
-      "scenarioName": "Login do usuário do Mano",
+    {
+      "scenarioName": "Buscar produtos por 'coleções' - Calças femininas",
       "request": {
-        "url": "/products?text=blusa",
+        "url": "/showcase/broeken",
         "method": "GET"
       },
       "response": {
         "status": 200,
-        "bodyFileName": "product/list/productList2.json",
+        "bodyFileName": "product/showcase/showcase2.json",
         "headers": {
           "Content-Type": "application/json; charset=utf-8"
         }
