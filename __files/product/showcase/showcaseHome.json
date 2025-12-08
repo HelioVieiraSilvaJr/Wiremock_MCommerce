@@ -10,6 +10,41 @@
             ]
         },
         {
+            "type": "doubleWideImages",
+            "items": [
+                {
+                    "action": "none",
+                    "imageUrl": "https://a.storyblok.com/f/172542/768x768/fea719c31a/2025_w48_web_proost-deals3.jpg/m/fit-in/540x0"
+                },
+                {
+                    "action": "none",
+                    "imageUrl": "https://a.storyblok.com/f/172542/768x768/9f53e352ff/2025_w48_web_proost-deals18-2.jpg/m/fit-in/540x0"
+                }
+            ]
+        },
+        {
+            "type": "doubleWideImages",
+            "items": [
+                {
+                    "action": "none",
+                    "imageUrl": "https://a.storyblok.com/f/172542/768x768/b3418cceac/2025_w48_web_proost-deals2.jpg/m/fit-in/540x0"
+                },
+                {
+                    "action": "none",
+                    "imageUrl": "https://a.storyblok.com/f/172542/768x768/69d3fa0379/2025_w48_web_proost-deals15.jpg/m/fit-in/540x0"
+                }
+            ]
+        },
+        {
+            "type": "wideImage",
+            "items": [
+                {
+                    "action": "none",
+                    "imageUrl": "https://a.storyblok.com/f/172542/525x330/244c2d80b7/cadeaubon-768x768.jpg/m/fit-in/768x0"
+                }
+            ]
+        },
+        {
             "type": "bubbles",
             "title": "Navegue por departamento",
             "items": [
@@ -33,8 +68,8 @@
                 },
                 {
                     "title": "Overhemden",
-                    "link": "showcase/overhemden",
-                    "action": "none",
+                    "link": "/showcase/overhemden",
+                    "action": "showcase",
                     "imageUrl": "https://a.storyblok.com/f/172542/320x320/8a9c4cd4dd/casual_overhemd_320x320.jpg/m/fit-in/160x0"
                 },
                 {
@@ -59,32 +94,6 @@
                     "link": "https://www.onlyformen.nl/",
                     "action": "openExternalLink",
                     "imageUrl": "https://a.storyblok.com/f/172542/1500x1575/b4ee603d83/proost-mobiel.jpg/m/fit-in/1920x0"
-                }
-            ]
-        },
-        {
-            "type": "doubleWideImages",
-            "items": [
-                {
-                    "action": "none",
-                    "imageUrl": "https://a.storyblok.com/f/172542/768x768/fea719c31a/2025_w48_web_proost-deals3.jpg/m/fit-in/540x0"
-                },
-                {
-                    "action": "none",
-                    "imageUrl": "https://a.storyblok.com/f/172542/768x768/9f53e352ff/2025_w48_web_proost-deals18-2.jpg/m/fit-in/540x0"
-                }
-            ]
-        },
-        {
-            "type": "doubleWideImages",
-            "items": [
-                {
-                    "action": "none",
-                    "imageUrl": "https://a.storyblok.com/f/172542/768x768/b3418cceac/2025_w48_web_proost-deals2.jpg/m/fit-in/540x0"
-                },
-                {
-                    "action": "none",
-                    "imageUrl": "https://a.storyblok.com/f/172542/768x768/69d3fa0379/2025_w48_web_proost-deals15.jpg/m/fit-in/540x0"
                 }
             ]
         },
@@ -119,49 +128,7 @@
             "items": [
                 {
                     "action": "none",
-                    "imageUrl": "https://a.storyblok.com/f/172542/525x330/244c2d80b7/cadeaubon-768x768.jpg/m/fit-in/768x0"
-                }
-            ]
-        },
-        {
-            "type": "productList",
-            "title": "Winterjassen",
-            "items": [
-                {
-                    "title": "Truien & Vesten",
-                    "link": "/showcase/home",
-                    "action": "none",
-                    "imageUrl": "https://a.storyblok.com/f/172542/320x320/2c307606dc/truien-320x320.jpg/m/fit-in/160x0"
-                },
-                {
-                    "title": "Broeken",
-                    "link": "showcase/broeken",
-                    "action": "none",
-                    "imageUrl": "https://a.storyblok.com/f/172542/320x320/0239694390/jeans_320x320v1.jpg/m/fit-in/160x0"
-                },
-                {
-                    "title": "Jassen",
-                    "link": "showcase/jassen",
-                    "action": "none",
-                    "imageUrl": "https://a.storyblok.com/f/172542/320x320/9180b36684/winterjas.jpg/m/fit-in/160x0"
-                },
-                {
-                    "title": "Overhemden",
-                    "link": "showcase/overhemden",
-                    "action": "none",
-                    "imageUrl": "https://a.storyblok.com/f/172542/320x320/8a9c4cd4dd/casual_overhemd_320x320.jpg/m/fit-in/160x0"
-                },
-                {
-                    "title": "Colberts",
-                    "link": "showcase/colberts",
-                    "action": "none",
-                    "imageUrl": "https://a.storyblok.com/f/172542/320x320/391c8b9220/colberts-320x320.jpg/m/fit-in/160x0"
-                },
-                {
-                    "title": "T-shirts & Polo's",
-                    "link": "showcase/t-shirts-en-polos",
-                    "action": "none",
-                    "imageUrl": "https://a.storyblok.com/f/172542/320x320/daa644ef15/polo-lange-mouw-320x320.jpg/m/fit-in/160x0"
+                    "imageUrl": "https://a.storyblok.com/f/172542/1050x660/f25f1477f2/hoofddorp_bar.jpg/m/fit-in/1440x0"
                 }
             ]
         }

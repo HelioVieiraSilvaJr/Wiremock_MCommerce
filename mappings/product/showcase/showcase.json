@@ -55,6 +55,48 @@
           "Content-Type": "application/json; charset=utf-8"
         }
       }
+    },
+    {
+      "scenarioName": "Buscar produtos por 'coleções' - Calças femininas",
+      "request": {
+        "url": "/showcase/overhemden",
+        "method": "GET"
+      },
+      "response": {
+        "status": 200,
+        "bodyFileName": "product/showcase/showcase4.json",
+        "headers": {
+          "Content-Type": "application/json; charset=utf-8"
+        }
+      }
+    },
+    {
+      "scenarioName": "Buscar produtos por 'coleções' - Calças femininas",
+      "request": {
+        "url": "/showcase/colberts",
+        "method": "GET"
+      },
+      "response": {
+        "status": 200,
+        "bodyFileName": "product/showcase/showcase4.json",
+        "headers": {
+          "Content-Type": "application/json; charset=utf-8"
+        }
+      }
+    },
+    {
+      "scenarioName": "Buscar produtos por 'coleções' - Calças femininas",
+      "request": {
+        "url": "/showcase/t-shirts-en-polos",
+        "method": "GET"
+      },
+      "response": {
+        "status": 200,
+        "bodyFileName": "product/showcase/showcase4.json",
+        "headers": {
+          "Content-Type": "application/json; charset=utf-8"
+        }
+      }
     }
   ]
 }
