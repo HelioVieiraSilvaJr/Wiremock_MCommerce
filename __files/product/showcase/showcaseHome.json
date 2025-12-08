@@ -21,14 +21,14 @@
                 },
                 {
                     "title": "Broeken",
-                    "link": "showcase/broeken",
-                    "action": "none",
+                    "link": "/showcase/broeken",
+                    "action": "showcase",
                     "imageUrl": "https://a.storyblok.com/f/172542/320x320/0239694390/jeans_320x320v1.jpg/m/fit-in/160x0"
                 },
                 {
                     "title": "Jassen",
-                    "link": "showcase/jassen",
-                    "action": "none",
+                    "link": "/showcase/jassen",
+                    "action": "showcase",
                     "imageUrl": "https://a.storyblok.com/f/172542/320x320/9180b36684/winterjas.jpg/m/fit-in/160x0"
                 },
                 {
@@ -39,14 +39,14 @@
                 },
                 {
                     "title": "Colberts",
-                    "link": "showcase/colberts",
-                    "action": "none",
+                    "link": "/showcase/colberts",
+                    "action": "showcase",
                     "imageUrl": "https://a.storyblok.com/f/172542/320x320/391c8b9220/colberts-320x320.jpg/m/fit-in/160x0"
                 },
                 {
                     "title": "T-shirts & Polo's",
-                    "link": "showcase/t-shirts-en-polos",
-                    "action": "none",
+                    "link": "/showcase/t-shirts-en-polos",
+                    "action": "showcase",
                     "imageUrl": "https://a.storyblok.com/f/172542/320x320/daa644ef15/polo-lange-mouw-320x320.jpg/m/fit-in/160x0"
                 }
             ]

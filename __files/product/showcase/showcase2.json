@@ -5,53 +5,79 @@
             "title": "Broeken",
             "items": [
                 {
-                    "title": "Campbell Gewatteerde jas",
-                    "link": "/showcase/Truien-&-Vesten",
+                    "title": "Replay X OFM. Calça jeans Ariick Hyperflex.",
+                    "link": "/showcase/broeken",
+                    "productId": "replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
                     "action": "none",
-                    "tag": "3x 99.99",
-                    "price": "99,99",
+                    "price": "209,00",
                     "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/1/0/106268_001_11_1.jpg"
                 },
                 {
-                    "title": "The BLUEPRINT Premium Schipperstrui",
-                    "link": "showcase/broeken",
-                    "tag": "3 voor 99,95",
+                    "title": "PME Legend Commander 3.0 Jeans",
+                    "link": "/showcase/broeken",
+                    "productId": "pme-legend-commander-3-0-jeans-097645-001",
+                    "tag": "2 voor 149,99",
                     "action": "none",
-                    "price": "79,95",
-                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/7/078481_001_1.jpg"
+                    "price": "119,99",
+                    "pricePromotional": "89,99",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/9/097645_001_1_1.jpg"
                 },
                 {
-                    "title": "J.C. RAGS Sweater",
-                    "link": "showcase/jassen",
+                    "title": "PME Legend Tailwheel Jeans",
+                    "link": "/showcase/broeken",
+                    "productId": "pme-legend-tailwheel-jeans-097655-001",
+                    "tag": "2 voor 149,99",
                     "action": "none",
-                    "tag": "50% korting",
-                    "price": "99,99",
-                    "pricePromotional": "49,95",
-                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/9/099155_004_11.jpg"
+                    "price": "119,99",
+                    "pricePromotional": "89,99",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/9/097655_001_1_1.jpg"
                 },
                 {
-                    "title": "The BLUEPRINT Premium Schipperstrui",
-                    "link": "showcase/overhemden",
+                    "title": "Replay Anbass Powerstretch Jeans",
+                    "link": "/showcase/overhemden",
+                    "productId": "replay-anbass-powerstretch-jeans-061521-001",
                     "action": "none",
-                    "tag": "20% korting",
-                    "price": "143,95",
-                    "imageUrl": "https://www.onlyformen.nl/img/1023/1279/webp/catalog/product/0/5/059702_025_1.jpg"
+                    "tag": "2 voor 149,99",
+                    "price": "119,99",
+                    "pricePromotional": "89,99",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/6/061521_001_11.jpg"
                 },
                 {
-                    "title": "Campbell Vest",
+                    "title": "PME Legend Commander 3.0 Jeans",
                     "link": "/showcase/Truien-&-Vesten",
+                    "productId": "pme-legend-commander-3-0-jeans-102177-001",
                     "action": "none",
-                    "price": "149,99",
-                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/9/099170_001_11.jpg"
+                    "price": "119,99",
+                    "pricePromotional": "89,99",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/1/0/102177_001_1.jpg"
                 },
                 {
-                    "title": "Campbell Gewatteerde jas",
+                    "title": "PME Legend Expedizor Cargo",
                     "link": "/showcase/Truien-&-Vesten",
-                    "tag": "40% korting",
+                    "productId": "pme-legend-expedizor-cargo-105925-001",
+                    "tag": "-20%",
                     "action": "none",
-                    "price": "129,99",
-                    "pricePromotional": "77,95",
-                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/9/099190_004_11.jpg"
+                    "price": "139,99",
+                    "pricePromotional": "111,95",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/1/0/105925_001_11.jpg"
+                },
+                {
+                    "title": "Campbell 5-pocket",
+                    "productId": "campbell-5-pocket-081586-001",
+                    "tag": "-70%",
+                    "action": "none",
+                    "price": "89,95",
+                    "pricePromotional": "26,95",
+                    "imageUrl": "https://www.onlyformen.nl/img/1023/1279/webp/catalog/product/0/8/081586_001_1_1.jpg"
+                },
+                {
+                    "title": "Mason's Chino",
+                    "productId": "mason-s-chino-104325-001",
+                    "tag": "-30%",
+                    "action": "none",
+                    "price": "179,00",
+                    "pricePromotional": "124,95",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/1/0/104325_001_11_1.jpg"
                 }
             ]
         }

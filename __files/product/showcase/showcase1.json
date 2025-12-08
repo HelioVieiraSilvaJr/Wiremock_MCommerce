@@ -52,6 +52,24 @@
                     "price": "129,99",
                     "pricePromotional": "77,95",
                     "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/9/099190_004_11.jpg"
+                },
+                {
+                    "title": "The BLUEPRINT Premium Pullover half zip",
+                    "productId": "078481-016",
+                    "tag": "-50%",
+                    "action": "none",
+                    "price": "79,95",
+                    "pricePromotional": "40,00",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/7/078481_016_30.jpg"
+                },
+                {
+                    "title": "Dutch Dandies Fonda turtleneck",
+                    "productId": "dutch-dandies-fonda-turtleneck-067853-006",
+                    "tag": null,
+                    "action": "none",
+                    "price": "119,95",
+                    "pricePromotional": null,
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/6/067853_006_1_3.jpg"
                 }
             ]
         }
