@@ -1,0 +1,252 @@
+{
+    "productSKU": [
+        {
+            "sku": "102739-001",
+            "name": "Navy",
+            "thumbSKU": "https://www.onlyformen.nl/img/1280/1600/webp/catalog/product/1/0/102739_001_11.jpg",
+            "images": [
+                {
+                    "type": "image",
+                    "url": "https://www.onlyformen.nl/img/1280/1600/webp/catalog/product/1/0/102739_001_11.jpg"
+                },
+                {
+                    "type": "video",
+                    "url": "https://player.vimeo.com/progressive_redirect/playback/1128109462/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=1782086521&signature=a0cadd33967b1ddd8d56d74a2db4eb36b799cfff12083e8786e36b7b00254bb4"
+                },
+                {
+                    "type": "image",
+                    "url": "https://www.onlyformen.nl/img/540/675/webp/catalog/product/1/0/102739_001_12.jpg"
+                },
+                {
+                    "type": "image",
+                    "url": "https://www.onlyformen.nl/img/540/675/webp/catalog/product/1/0/102739_001_13.jpg"
+                },
+                {
+                    "type": "image",
+                    "url": "https://www.onlyformen.nl/img/540/675/webp/catalog/product/1/0/102739_001_14.jpg"
+                },
+                {
+                    "type": "image",
+                    "url": "https://www.onlyformen.nl/img/540/675/webp/catalog/product/1/0/102739_001_15.jpg"
+                },
+                {
+                    "type": "image",
+                    "url": "https://www.onlyformen.nl/img/540/675/webp/catalog/product/1/0/102739_001_16.jpg"
+                },
+                {
+                    "type": "image",
+                    "url": "https://www.onlyformen.nl/img/540/675/webp/catalog/product/1/0/102739_001_18.jpg"
+                },
+                {
+                    "type": "image",
+                    "url": "https://www.onlyformen.nl/img/540/675/webp/catalog/product/1/0/102739_001_33.jpg"
+                }
+            ],
+            "sizes": [
+                {
+                    "size": "S",
+                    "available": true,
+                    "senseOfUrgency": "Wees snel! Nog 3 artikelen beschikbaar in deze maat!"
+                },
+                {
+                    "size": "M",
+                    "available": true
+                },
+                {
+                    "size": "L",
+                    "available": false
+                },
+                {
+                    "size": "XL",
+                    "available": true
+                },
+                {
+                    "size": "XXL",
+                    "available": true,
+                    "senseOfUrgency": "Wees snel! Nog 2 artikelen beschikbaar in deze maat!"
+                }
+            ]
+        },
+        {
+            "sku": "102739-002",
+            "name": "Dark green",
+            "thumbSKU": "https://www.onlyformen.nl/img/400/500/webp/catalog/product/1/0/102739_002_11.jpg",
+            "images": [
+                {
+                    "type": "image",
+                    "url": "https://www.onlyformen.nl/img/400/500/webp/catalog/product/1/0/102739_002_11.jpg"
+                },
+                {
+                    "type": "video",
+                    "url": "https://player.vimeo.com/progressive_redirect/playback/1128109487/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=1782086521&signature=cf0667319d0350cc5e0eaad3c75d5e16239c3f0167796d7969c79856d43da66f"
+                },
+                {
+                    "type": "image",
+                    "url": "https://www.onlyformen.nl/img/400/500/webp/catalog/product/1/0/102739_002_12.jpg"
+                },
+                {
+                    "type": "image",
+                    "url": "https://www.onlyformen.nl/img/400/500/webp/catalog/product/1/0/102739_002_13.jpg"
+                },
+                {
+                    "type": "image",
+                    "url": "https://www.onlyformen.nl/img/400/500/webp/catalog/product/1/0/102739_002_17.jpg"
+                },
+                {
+                    "type": "image",
+                    "url": "https://www.onlyformen.nl/img/400/500/webp/catalog/product/1/0/102739_002_18.jpg"
+                },
+                {
+                    "type": "image",
+                    "url": "https://www.onlyformen.nl/img/400/500/webp/catalog/product/1/0/102739_002_33.jpg"
+                },
+                {
+                    "type": "image",
+                    "url": "https://www.onlyformen.nl/img/540/675/webp/catalog/product/1/0/102739_001_18.jpg"
+                },
+                {
+                    "type": "image",
+                    "url": "https://www.onlyformen.nl/img/540/675/webp/catalog/product/1/0/102739_001_33.jpg"
+                }
+            ],
+            "sizes": [
+                {
+                    "size": "S",
+                    "available": false
+                },
+                {
+                    "size": "M",
+                    "available": false
+                },
+                {
+                    "size": "L",
+                    "available": false
+                },
+                {
+                    "size": "XL",
+                    "available": true,
+                    "senseOfUrgency": "Wees snel! Nog 1 artikelen beschikbaar in deze maat!"
+                },
+                {
+                    "size": "XXL",
+                    "available": true
+                }
+            ]
+        }
+    ],
+    "title": "Campbell Gewatteerde jas",
+    "brand": "Only & Sons",
+    "productId": "replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+    "price": "179,99",
+    "pricePromotional": "107,95",
+    "tag": "-40%",
+    "sections": [
+        {
+            "type": "highlights",
+            "items": [
+                {
+                    "title": "Gratis verzending vanaf 50,-"
+                },
+                {
+                    "title": "Gratis ophalen en retourneren in onze 25 winkels"
+                },
+                {
+                    "title": "Achteraf betalen is mogelijk"
+                }
+            ]
+        },
+        {
+            "type": "accordion",
+            "items": [
+                {
+                    "title": "Alles over dit product",
+                    "text": "Campbell Padded Jacket Zane is jouw ideale metgezel voor het koude seizoen. Deze navy winterjas combineert stijl met functionaliteit, dankzij de gewatteerde constructie die je warm houdt. Met een praktische ritssluiting en diepe zakken is het een praktische keuze. De opstaande kraag geeft extra bescherming tegen de wind.\n\nCampbell staat voor kwaliteit en eigentijdse stijl. Het merk streeft ernaar om comfort en mode te integreren in elk kledingstuk."
+                },
+                {
+                    "title": "Productinformatie",
+                    "text": "Kleur: Navy \nPasvorm: Regular fit \nArtikelnummer: 102739-001 \nArtikelnummer leverancier: Zane"
+                },
+                {
+                    "title": "Bezorgen en retourneren",
+                    "text": "Bij OFM rekenen we retourkosten, afhankelijk van de vervoerder die je kiest. De kosten voor het retourneren via DHL zijn €4,25 voor Nederland, en €4,50 voor België en Duitsland. Via PostNL zijn de retourkosten €6,95. Je kunt je retour aanmelden via ofm.returnless.com, waar je ook direct kunt betalen voor het retourlabel. Bewaar deze goed totdat wij de ontvangst van het pakket bevestigd hebben.\n\nWil je 1 artikel retourneren? Dan kan je deze zonder extra kosten terugsturen! Als je meer dan 1 artikel wilt retourneren, betaal je een kleine bijdrage van €0,25 per extra item. Waarom doen we dit? We willen je aanmoedigen om bewuster en selectiever online te shoppen.\n\nHeb je twijfels over de maat? Maak gebruik van onze handige maattool die je bij elk artikel op de website kunt vinden voor advies. Of neem gerust contact op met onze klantenservice, we helpen je graag!"
+                }
+            ]
+        },
+        {
+            "type": "productListHorizontal",
+            "title": "3 voor 99,95 - Truien & Vesten",
+            "items": [
+                {
+                    "title": "Campbell Gewatteerde jas",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
+                    "tag": "3x 99,95",
+                    "price": "99,99",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/1/0/102739_001_11.jpg"
+                },
+                {
+                    "title": "The BLUEPRINT Premium Schipperstrui",
+                    "tag": "3 voor 99,95",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
+                    "price": "79,95",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/7/078481_001_1.jpg"
+                },
+                {
+                    "title": "J.C. RAGS Sweater",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
+                    "tag": "3x 99,95",
+                    "price": "99,99",
+                    "pricePromotional": "49,95",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/9/099155_004_11.jpg"
+                },
+                {
+                    "title": "The BLUEPRINT Premium Schipperstrui",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
+                    "tag": "3x 99,95",
+                    "price": "143,95",
+                    "imageUrl": "https://www.onlyformen.nl/img/1023/1279/webp/catalog/product/0/5/059702_025_1.jpg"
+                },
+                {
+                    "title": "Campbell Vest",
+                    "tag": "3x 99,95",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
+                    "price": "149,99",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/9/099170_001_11.jpg"
+                },
+                {
+                    "title": "Campbell Gewatteerde jas",
+                    "tag": "3x 99,95",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
+                    "price": "129,99",
+                    "pricePromotional": "77,95",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/9/099190_004_11.jpg"
+                },
+                {
+                    "title": "The BLUEPRINT Premium Pullover half zip",
+                    "productId": "078481-016",
+                    "tag": "3x 99,95",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
+                    "price": "79,95",
+                    "pricePromotional": "40,00",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/7/078481_016_30.jpg"
+                },
+                {
+                    "title": "Dutch Dandies Fonda turtleneck",
+                    "productId": "dutch-dandies-fonda-turtleneck-067853-006",
+                    "tag": "3x 99,95",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
+                    "price": "119,95",
+                    "pricePromotional": null,
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/6/067853_006_1_3.jpg"
+                }
+            ]
+        }
+    ]
+}

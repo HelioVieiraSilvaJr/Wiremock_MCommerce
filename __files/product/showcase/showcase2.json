@@ -6,37 +6,37 @@
             "items": [
                 {
                     "title": "Replay X OFM. Calça jeans Ariick Hyperflex.",
-                    "link": "/showcase/broeken",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
                     "productId": "replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
-                    "action": "none",
                     "price": "209,00",
                     "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/1/0/106268_001_11_1.jpg"
                 },
                 {
                     "title": "PME Legend Commander 3.0 Jeans",
-                    "link": "/showcase/broeken",
                     "productId": "pme-legend-commander-3-0-jeans-097645-001",
                     "tag": "2 voor 149,99",
-                    "action": "none",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
                     "price": "119,99",
                     "pricePromotional": "89,99",
                     "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/9/097645_001_1_1.jpg"
                 },
                 {
                     "title": "PME Legend Tailwheel Jeans",
-                    "link": "/showcase/broeken",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
                     "productId": "pme-legend-tailwheel-jeans-097655-001",
                     "tag": "2 voor 149,99",
-                    "action": "none",
                     "price": "119,99",
                     "pricePromotional": "89,99",
                     "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/9/097655_001_1_1.jpg"
                 },
                 {
                     "title": "Replay Anbass Powerstretch Jeans",
-                    "link": "/showcase/overhemden",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
                     "productId": "replay-anbass-powerstretch-jeans-061521-001",
-                    "action": "none",
                     "tag": "2 voor 149,99",
                     "price": "119,99",
                     "pricePromotional": "89,99",
@@ -44,37 +44,39 @@
                 },
                 {
                     "title": "PME Legend Commander 3.0 Jeans",
-                    "link": "/showcase/Truien-&-Vesten",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
                     "productId": "pme-legend-commander-3-0-jeans-102177-001",
-                    "action": "none",
                     "price": "119,99",
                     "pricePromotional": "89,99",
                     "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/1/0/102177_001_1.jpg"
                 },
                 {
                     "title": "PME Legend Expedizor Cargo",
-                    "link": "/showcase/Truien-&-Vesten",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
                     "productId": "pme-legend-expedizor-cargo-105925-001",
                     "tag": "-20%",
-                    "action": "none",
                     "price": "139,99",
                     "pricePromotional": "111,95",
                     "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/1/0/105925_001_11.jpg"
                 },
                 {
                     "title": "Campbell 5-pocket",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
                     "productId": "campbell-5-pocket-081586-001",
                     "tag": "-70%",
-                    "action": "none",
                     "price": "89,95",
                     "pricePromotional": "26,95",
                     "imageUrl": "https://www.onlyformen.nl/img/1023/1279/webp/catalog/product/0/8/081586_001_1_1.jpg"
                 },
                 {
                     "title": "Mason's Chino",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
                     "productId": "mason-s-chino-104325-001",
                     "tag": "-30%",
-                    "action": "none",
                     "price": "179,00",
                     "pricePromotional": "124,95",
                     "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/1/0/104325_001_11_1.jpg"

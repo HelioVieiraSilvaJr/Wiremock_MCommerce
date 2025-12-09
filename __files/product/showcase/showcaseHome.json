@@ -5,6 +5,7 @@
             "items": [
                 {
                     "action": "none",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
                     "imageUrl": "https://a.storyblok.com/f/172542/1500x1575/b4ee603d83/proost-mobiel.jpg/m/fit-in/1920x0"
                 }
             ]
@@ -87,13 +88,87 @@
             ]
         },
         {
+            "type": "productListHorizontal",
+            "title": "Truien & Vesten",
+            "items": [
+                {
+                    "title": "Campbell Gewatteerde jas",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
+                    "tag": "3x 99.99",
+                    "price": "99,99",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/1/0/102739_001_11.jpg"
+                },
+                {
+                    "title": "The BLUEPRINT Premium Schipperstrui",
+                    "tag": "3 voor 99,95",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
+                    "price": "79,95",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/7/078481_001_1.jpg"
+                },
+                {
+                    "title": "J.C. RAGS Sweater",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
+                    "tag": "50% korting",
+                    "price": "99,99",
+                    "pricePromotional": "49,95",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/9/099155_004_11.jpg"
+                },
+                {
+                    "title": "The BLUEPRINT Premium Schipperstrui",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
+                    "tag": "20% korting",
+                    "price": "143,95",
+                    "imageUrl": "https://www.onlyformen.nl/img/1023/1279/webp/catalog/product/0/5/059702_025_1.jpg"
+                },
+                {
+                    "title": "Campbell Vest",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
+                    "price": "149,99",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/9/099170_001_11.jpg"
+                },
+                {
+                    "title": "Campbell Gewatteerde jas",
+                    "tag": "40% korting",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
+                    "price": "129,99",
+                    "pricePromotional": "77,95",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/9/099190_004_11.jpg"
+                },
+                {
+                    "title": "The BLUEPRINT Premium Pullover half zip",
+                    "productId": "078481-016",
+                    "tag": "-50%",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
+                    "price": "79,95",
+                    "pricePromotional": "40,00",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/7/078481_016_30.jpg"
+                },
+                {
+                    "title": "Dutch Dandies Fonda turtleneck",
+                    "productId": "dutch-dandies-fonda-turtleneck-067853-006",
+                    "tag": null,
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
+                    "price": "119,95",
+                    "pricePromotional": null,
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/6/067853_006_1_3.jpg"
+                }
+            ]
+        },
+        {
             "type": "contentMarkdown",
             "items": [
                 {
                     "text": "### Waar passie voor mode en plezier samenkomen\n\n# **Werken bij OFM.**\n\nBij OFM. draait het om meer dan alleen mode. Wij geloven dat werken leuk, inspirerend én motiverend moet zijn. Daarom creëren we een omgeving waarin jij helemaal jezelf kunt zijn, je talenten kunt laten groeien en elke dag met een glimlach naar je werk komt.\n\nBen jij enthousiast, gedreven en heb je een passie voor mode? Solliciteer dan bij ons en maak deel uit van een dynamisch team dat altijd op zoek is naar de laatste trends en een uitstekende service.\n\n### [Bekijk onze vacatures](https://www.werkenbijofm.nl/?_gl=1*5iuh2s*_gcl_au*MTEwNjczMTE5LjE3NjQ2MTM3NzguMjc1MzAyOTE4LjE3NjUxMTkxNjguMTc2NTExOTQ2MA..*FPAU*MTEwNjczMTE5LjE3NjQ2MTM3Nzg.*_ga*OTAwNDQxMDMzLjE3NjQ2MTM3NzM.*_ga_4ZNXBSVHB3*czE3NjUxMTA0ODUkbzQkZzEkdDE3NjUxMTk0NTkkajM2JGwwJGgxNzEzOTQwMTM5*_fplc*c29PWHpOQmFSOTVpdmNvYzE5ckVPczlWQlR2eFcwcXRRQjVndyUyQk9FeGl6NFdNR2dtdFhTbDAlMkZ3TzJJTklodXNOJTJCRUhrUEdSWnhOajY4Qk0xdndQVXd5YW5iQUdjUHh5NyUyQjNPWXozMUhxc0dGZXpiY29jbjcyYmZaeGs0YVElM0QlM0Q.)",
                     "link": "https://www.onlyformen.nl/",
-                    "action": "openExternalLink",
-                    "imageUrl": "https://a.storyblok.com/f/172542/1500x1575/b4ee603d83/proost-mobiel.jpg/m/fit-in/1920x0"
+                    "action": "openExternalLink"
                 }
             ]
         },
@@ -102,22 +177,26 @@
             "title": "Winter musthaves",
             "items": [
                 {
-                    "action": "none",
+                    "link": "/showcase/Truien-&-Vesten",
+                    "action": "showcase",
                     "title": "Jeans",
                     "imageUrl": "https://a.storyblok.com/f/172542/768x768/6570791d18/jeans-768x768.jpg/m/fit-in/540x0"
                 },
                 {
-                    "action": "none",
+                    "link": "/showcase/broeken",
+                    "action": "showcase",
                     "title": "Winterjassen",
                     "imageUrl": "https://a.storyblok.com/f/172542/768x768/2fcfc88ed7/winterjassen-768x768.jpg/m/fit-in/540x0"
                 },
                 {
-                    "action": "none",
+                    "link": "/showcase/jassen",
+                    "action": "showcase",
                     "title": "Warme herfsttinten",
                     "imageUrl": "https://a.storyblok.com/f/172542/768x768/2a480f9dc3/truien-768x768-denham.jpg/m/fit-in/540x0"
                 },
                 {
-                    "action": "none",
+                    "link": "/showcase/overhemden",
+                    "action": "showcase",
                     "title": "Ruiten",
                     "imageUrl": "https://a.storyblok.com/f/172542/768x768/1de4f6eba8/overshirt-768x768.jpg/m/fit-in/540x0"
                 }
