@@ -11,41 +11,6 @@
             ]
         },
         {
-            "type": "doubleWideImages",
-            "items": [
-                {
-                    "action": "none",
-                    "imageUrl": "https://a.storyblok.com/f/172542/768x768/fea719c31a/2025_w48_web_proost-deals3.jpg/m/fit-in/540x0"
-                },
-                {
-                    "action": "none",
-                    "imageUrl": "https://a.storyblok.com/f/172542/768x768/9f53e352ff/2025_w48_web_proost-deals18-2.jpg/m/fit-in/540x0"
-                }
-            ]
-        },
-        {
-            "type": "doubleWideImages",
-            "items": [
-                {
-                    "action": "none",
-                    "imageUrl": "https://a.storyblok.com/f/172542/768x768/b3418cceac/2025_w48_web_proost-deals2.jpg/m/fit-in/540x0"
-                },
-                {
-                    "action": "none",
-                    "imageUrl": "https://a.storyblok.com/f/172542/768x768/69d3fa0379/2025_w48_web_proost-deals15.jpg/m/fit-in/540x0"
-                }
-            ]
-        },
-        {
-            "type": "wideImage",
-            "items": [
-                {
-                    "action": "none",
-                    "imageUrl": "https://a.storyblok.com/f/172542/525x330/244c2d80b7/cadeaubon-768x768.jpg/m/fit-in/768x0"
-                }
-            ]
-        },
-        {
             "type": "bubbles",
             "title": "Navegue por departamento",
             "items": [
@@ -84,6 +49,32 @@
                     "link": "/showcase/t-shirts-en-polos",
                     "action": "showcase",
                     "imageUrl": "https://a.storyblok.com/f/172542/320x320/daa644ef15/polo-lange-mouw-320x320.jpg/m/fit-in/160x0"
+                }
+            ]
+        },
+        {
+            "type": "doubleWideImages",
+            "items": [
+                {
+                    "action": "none",
+                    "imageUrl": "https://a.storyblok.com/f/172542/768x768/fea719c31a/2025_w48_web_proost-deals3.jpg/m/fit-in/540x0"
+                },
+                {
+                    "action": "none",
+                    "imageUrl": "https://a.storyblok.com/f/172542/768x768/9f53e352ff/2025_w48_web_proost-deals18-2.jpg/m/fit-in/540x0"
+                }
+            ]
+        },
+        {
+            "type": "doubleWideImages",
+            "items": [
+                {
+                    "action": "none",
+                    "imageUrl": "https://a.storyblok.com/f/172542/768x768/b3418cceac/2025_w48_web_proost-deals2.jpg/m/fit-in/540x0"
+                },
+                {
+                    "action": "none",
+                    "imageUrl": "https://a.storyblok.com/f/172542/768x768/69d3fa0379/2025_w48_web_proost-deals15.jpg/m/fit-in/540x0"
                 }
             ]
         },
@@ -208,6 +199,15 @@
                 {
                     "action": "none",
                     "imageUrl": "https://a.storyblok.com/f/172542/1050x660/f25f1477f2/hoofddorp_bar.jpg/m/fit-in/1440x0"
+                }
+            ]
+        },
+        {
+            "type": "wideImage",
+            "items": [
+                {
+                    "action": "none",
+                    "imageUrl": "https://a.storyblok.com/f/172542/525x330/244c2d80b7/cadeaubon-768x768.jpg/m/fit-in/768x0"
                 }
             ]
         }
