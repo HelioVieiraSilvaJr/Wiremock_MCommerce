@@ -1,0 +1,153 @@
+{
+    "products": [
+        {
+            "sku": "102739-001",
+            "productId": "replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+            "name": "Campbell Gewatteerde jas",
+            "thumbSKU": "https://www.onlyformen.nl/img/1280/1600/webp/catalog/product/1/0/102739_001_11.jpg",
+            "size": "M",
+            "tag": "-40%",
+            "price": "179,99",
+            "pricePromotional": "107,95"
+        },
+        {
+            "sku": "102739-002",
+            "productId": "replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+            "name": "Campbell Gewatteerde jas",
+            "thumbSKU": "https://www.onlyformen.nl/img/400/500/webp/catalog/product/1/0/102739_002_11.jpg",
+            "size": "L",
+            "tag": "-20%",
+            "price": "179,99",
+            "pricePromotional": "107,95"
+        }
+    ],
+    "billingSummary": {
+        "subtotal": "287,94",
+        "discounts": "72,04",
+        "shipping": "0,00",
+        "total": "215,90"
+    },
+    "sections": [
+        {
+            "type": "bandListHorizontal",
+            "title": "We accepteren",
+            "items": [
+                {
+                    "imageUrl": "https://a.storyblok.com/f/172542/56x32/2c79c93db7/ideal.svg"
+                },
+                {
+                    "imageUrl": "https://a.storyblok.com/f/172542/56x32/2f5525a4af/riverty-logo-v2.jpg"
+                },
+                {
+                    "imageUrl": "https://a.storyblok.com/f/172542/56x32/01fbb7846f/mastercard.svg"
+                },
+                {
+                    "imageUrl": "https://a.storyblok.com/f/172542/56x32/de0f9fbdec/visa.svg"
+                },
+                {
+                    "imageUrl": "https://a.storyblok.com/f/172542/56x32/4ed0b7caba/fb2.png"
+                }
+            ]
+        },
+        {
+            "type": "highlights",
+            "items": [
+                {
+                    "title": "Gratis verzending vanaf 50,-"
+                },
+                {
+                    "title": "Verwachte levertijd: 1 tot 3 werkdagen"
+                }
+            ]
+        },
+        {
+            "type": "accordion",
+            "items": [
+                {
+                    "title": "Alles over dit product",
+                    "text": "Campbell Padded Jacket Zane is jouw ideale metgezel voor het koude seizoen. Deze navy winterjas combineert stijl met functionaliteit, dankzij de gewatteerde constructie die je warm houdt. Met een praktische ritssluiting en diepe zakken is het een praktische keuze. De opstaande kraag geeft extra bescherming tegen de wind.\n\nCampbell staat voor kwaliteit en eigentijdse stijl. Het merk streeft ernaar om comfort en mode te integreren in elk kledingstuk."
+                },
+                {
+                    "title": "Productinformatie",
+                    "text": "Kleur: Navy \nPasvorm: Regular fit \nArtikelnummer: 102739-001 \nArtikelnummer leverancier: Zane"
+                }
+            ]
+        },
+        {
+            "type": "productListHorizontal",
+            "title": "3 voor 99,95 - Truien & Vesten",
+            "items": [
+                {
+                    "title": "Campbell Gewatteerde jas",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
+                    "tag": "3x 99,95",
+                    "price": "99,99",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/1/0/102739_001_11.jpg"
+                },
+                {
+                    "title": "The BLUEPRINT Premium Schipperstrui",
+                    "tag": "3 voor 99,95",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
+                    "price": "79,95",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/7/078481_001_1.jpg"
+                },
+                {
+                    "title": "J.C. RAGS Sweater",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
+                    "tag": "3x 99,95",
+                    "price": "99,99",
+                    "pricePromotional": "49,95",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/9/099155_004_11.jpg"
+                },
+                {
+                    "title": "The BLUEPRINT Premium Schipperstrui",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
+                    "tag": "3x 99,95",
+                    "price": "143,95",
+                    "imageUrl": "https://www.onlyformen.nl/img/1023/1279/webp/catalog/product/0/5/059702_025_1.jpg"
+                },
+                {
+                    "title": "Campbell Vest",
+                    "tag": "3x 99,95",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
+                    "price": "149,99",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/9/099170_001_11.jpg"
+                },
+                {
+                    "title": "Campbell Gewatteerde jas",
+                    "tag": "3x 99,95",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
+                    "price": "129,99",
+                    "pricePromotional": "77,95",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/9/099190_004_11.jpg"
+                },
+                {
+                    "title": "The BLUEPRINT Premium Pullover half zip",
+                    "productId": "078481-016",
+                    "tag": "3x 99,95",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
+                    "price": "79,95",
+                    "pricePromotional": "40,00",
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/7/078481_016_30.jpg"
+                },
+                {
+                    "title": "Dutch Dandies Fonda turtleneck",
+                    "productId": "dutch-dandies-fonda-turtleneck-067853-006",
+                    "tag": "3x 99,95",
+                    "link": "/product/replay-x-ofm-calca-jeans-ariick-hyperflex-106268-001",
+                    "action": "productDetail",
+                    "price": "119,95",
+                    "pricePromotional": null,
+                    "imageUrl": "https://www.onlyformen.nl/img/1920/2400/webp/catalog/product/0/6/067853_006_1_3.jpg"
+                }
+            ]
+        }
+    ]
+}
